@@ -1,0 +1,57 @@
+@import "variables";
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none !important;
+}
+
+body{
+    background: $bodyColor;
+    color: $primaryFontColor;
+}
+
+// Стили для окна предупреждения о куки
+#cookie-notice {
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    width: 340px;
+    height: 140px;
+    background: $blocksBackground;
+    color: $primaryFontColor;
+    font-family: $geistMonoFont;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#cookie-notice .cookie-text {
+    font-size: 14px;
+    line-height: 1.4;
+    margin-bottom: 20px;
+}
+
+#cookie-notice .cookie-button {
+    background: $primaryFontColor;
+    color: $bodyColor;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-family: $geistMonoFont;
+    font-size: 12px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+#cookie-notice .cookie-button:hover {
+    opacity: 0.8;
+}
+

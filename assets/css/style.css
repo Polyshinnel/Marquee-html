@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "ApocLC-Regular";
+  src: url("../fonts/ApocLC-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "IngoStem";
+  src: url("../fonts/IngoStem.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: "GeistMono-Regular";
+  src: url("../fonts/GeistMono-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none !important;
+}
+
+body {
+  background: #131313;
+  color: #e5e5e5;
+}
+
+#cookie-notice {
+  position: fixed;
+  bottom: 50px;
+  right: 50px;
+  width: 340px;
+  height: 140px;
+  background: #1c1c1c;
+  color: #e5e5e5;
+  font-family: "GeistMono-Regular", monospace;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#cookie-notice .cookie-text {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+#cookie-notice .cookie-button {
+  background: #e5e5e5;
+  color: #131313;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-family: "GeistMono-Regular", monospace;
+  font-size: 12px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+#cookie-notice .cookie-button:hover {
+  opacity: 0.8;
+}/*# sourceMappingURL=style.css.map */
